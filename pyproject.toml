@@ -29,11 +29,11 @@ dependencies = [
     # Ecobee._request_with_refresh, which owns ecobee's non-standard auth error
     # mapping (HTTP 500 + status.code 14/1/16, not 401). Read the release notes
     # before widening this constraint. See src/ecobee_importer/ecobee.py.
-    "python-ecobee-api>=0.4.1,<0.5",
+    "python-ecobee-api>=0.4.1,<0.6",
 ]
 
 [project.optional-dependencies]
-bootstrap = ["python-ecobee-api>=0.4.1,<0.5"]
+bootstrap = ["python-ecobee-api>=0.4.1,<0.6"]
 dev = [
   "pytest>=8",
   "ruff>=0.6",
